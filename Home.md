@@ -1,3 +1,3 @@
-# Sprint 1
+## Sprint 1
 
 Semana 2: entrega de sprint
