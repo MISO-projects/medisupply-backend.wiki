@@ -10,8 +10,14 @@
 
 ### Burndown chart
 ### Velocity chart
-### Value chart
-### Releaseburndown chart
+### Business value chart
+
+<img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 27 51 PM" src="https://github.com/user-attachments/assets/0403934b-4888-4041-a3ee-d95896811820" />
+
+### Release burndown chart
+
+<img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 28 36 PM" src="https://github.com/user-attachments/assets/7a0c4534-8fd4-4876-a66f-b33cb9199ccd" />
+
 ### Codecoverage chart
 
 ## Retrospectiva
