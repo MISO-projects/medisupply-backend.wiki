@@ -9,7 +9,15 @@
 ## Evidencias de cierre sprint
 
 ### Burndown chart
+
+<img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 30 48 PM" src="https://github.com/user-attachments/assets/97bd7206-b770-4d17-8dfc-7081ceaeb673" />
+
+
 ### Velocity chart
+
+<img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 31 34 PM" src="https://github.com/user-attachments/assets/54b41554-8203-463f-882d-9e57defd31bd" />
+
+
 ### Business value chart
 
 <img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 27 51 PM" src="https://github.com/user-attachments/assets/0403934b-4888-4041-a3ee-d95896811820" />
