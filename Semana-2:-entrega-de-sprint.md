@@ -57,6 +57,10 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 <img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 28 36 PM" src="https://github.com/user-attachments/assets/7a0c4534-8fd4-4876-a66f-b33cb9199ccd" />
 
 ### Codecoverage chart
+#### Coverage de los servicios backend
+![render1760928970467](https://github.com/user-attachments/assets/414c0d97-ccb5-4d06-87b4-0f7442dc775d)
+
+
 #### Coverage de la aplicación web
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/1d44bd5e-f42f-4355-9ac7-76805ce886a6" />
 
