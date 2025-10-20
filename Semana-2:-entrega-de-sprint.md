@@ -22,10 +22,10 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 * Se mantendrá la comunicación constante y colaboración entre compañeros como fortaleza clave del equipo.
 * Se priorizará mejorar la estabilidad de las pruebas y actualizar el tablero y las métricas a tiempo para reflejar el avance real del Sprint.
 
-<img width="1513" height="885" alt="image" src="https://github.com/user-attachments/assets/aeb2a86b-29a3-47ff-9825-b899d674abef" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/aeb2a86b-29a3-47ff-9825-b899d674abef" />
 
 ## Historias de usuario detalladas del Sprint 2
 
-Link a historias de usuario del Sprint 2
+[Link a historias de usuario del Sprint 2](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
 
 ## Video con evidencias
