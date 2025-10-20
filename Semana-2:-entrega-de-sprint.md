@@ -58,7 +58,7 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 
 ### Codecoverage chart
 #### Coverage de la aplicación móvil
-<img width="1318" height="368" alt="image" src="https://github.com/user-attachments/assets/d408f515-571d-4a1e-b04a-6e616b94c7f3" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/d408f515-571d-4a1e-b04a-6e616b94c7f3" />
 
 ## Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
