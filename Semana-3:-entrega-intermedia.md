@@ -10,6 +10,9 @@ En los siguientes links se pueden ver las evidencias de la integración continua
 - [Integración continua](https://github.com/MISO-projects/medisupply-web/actions/workflows/main-ci.yml)
 - [Despliegue continuo](https://github.com/MISO-projects/medisupply-web/actions/workflows/deploy-gke.yml)
 
+### Sprint Backlog y asignación por integrante
+Se puede ver la asignación de tareas y la puntuación respectiva en el [tablero del proyecto](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1)
+
 ### Commits / pullrequest
 En los siguientes links se pueden ver los commits y los pull requests para cada repositorio:
 - [Backend - Commits](https://github.com/MISO-projects/medisupply-backend/commits/main)
@@ -18,9 +21,6 @@ En los siguientes links se pueden ver los commits y los pull requests para cada 
 - [Frontend - Pull requests](https://github.com/MISO-projects/medisupply-web/pulls)
 - [Mobile - Commits](https://github.com/MISO-projects/medisupply-mobile/pulls)
 - [Mobile - Pull requests](https://github.com/MISO-projects/medisupply-mobile/pulls)
-
-### Sprint Backlog y asignación por integrante
-Se puede ver la asignación de tareas y la puntuación respectiva en el [tablero del proyecto](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1)
 
 ### Flujo de trabajo y estrategia de versionamiento
 
