@@ -49,5 +49,8 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 ### Business value chart
 <img width="100%" height="auto" alt="Screenshot 2025-10-26 at 6 12 49 PM" src="https://github.com/user-attachments/assets/0dcb7e9d-86d5-4de6-bab1-b9ee692ad567" />
 
+## Tablero del proyecto
+https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
+
 ## Video con evidencias
 [Link del video en voicethread](https://voicethread.com/myvoice/thread/31802398)
