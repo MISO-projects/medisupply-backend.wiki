@@ -19,6 +19,9 @@ En los siguientes links se pueden ver los commits y los pull requests para cada 
 - [Mobile - Commits](https://github.com/MISO-projects/medisupply-mobile/pulls)
 - [Mobile - Pull requests](https://github.com/MISO-projects/medisupply-mobile/pulls)
 
+### Sprint Backlog y asignación por integrante
+Se puede ver la asignación de tareas y la puntuación respectiva en el [tablero del proyecto](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1)
+
 ### Flujo de trabajo y estrategia de versionamiento
 
 Para el flujo de trabajo se utilizó el flujo de trabajo trunk based development, donde 
