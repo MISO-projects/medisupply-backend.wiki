@@ -1,3 +1,7 @@
 ## Sprint 1
 
 [Semana 2: entrega de sprint](https://github.com/MISO-projects/medisupply-backend/wiki/Semana-2:-entrega-de-sprint)
+
+## Sprint 2
+
+[Semana 3: entrega intermedia](https://github.com/MISO-projects/medisupply-backend/wiki/Semana-3:-entrega-intermedia)
