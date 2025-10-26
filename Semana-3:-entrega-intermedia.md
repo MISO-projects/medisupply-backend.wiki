@@ -36,6 +36,11 @@ Para este sprint se consideraron únicamente pruebas unitarias, de acuerdo a la 
 Las pruebas unitarias se ejecutan en el pull request para verificar que el cambio no rompa la funcionalidad existente.
 El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados en la sección de evidencias de avance se pueden ver las pruebas unitarias.
 
+- [Ejecución de pruebas para integración continua backend](https://github.com/MISO-projects/medisupply-backend/actions/workflows/ci-tests.yml)
+- [Ejecución de pruebas para integración continua frontend](https://github.com/MISO-projects/medisupply-web/actions/workflows/main-ci.yml)
+
+Durante el transcurso del sprint se crearan las pruebas de integración entre el servicio de pedido e inventario
+
 ## Métricas de avance semanal
 
 ### Burndown chart
