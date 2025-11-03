@@ -42,11 +42,9 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 
 <img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 30 48 PM" src="https://github.com/user-attachments/assets/97bd7206-b770-4d17-8dfc-7081ceaeb673" />
 
-
 ### Velocity chart
 
 <img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 31 34 PM" src="https://github.com/user-attachments/assets/54b41554-8203-463f-882d-9e57defd31bd" />
-
 
 ### Business value chart
 
@@ -71,16 +69,17 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 ## Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
 
+* Es necesario validar las dependencias entre HU previo a la asignación.
+* Mejorar la coordinación con el tutor para las reuniones de demo.
+* Ser más explícitos con los entregables de la semana.
 * Es necesario evitar dejar desarrollos y PRs para la última semana y asegurarse de incluir las pruebas unitarias desde el inicio.
-* Se acordó mejorar el seguimiento del progreso mediante el uso constante del tablero y reuniones diarias cortas.
 * Se mantendrá la comunicación constante y colaboración entre compañeros como fortaleza clave del equipo.
-* Se priorizará mejorar la estabilidad de las pruebas y actualizar el tablero y las métricas a tiempo para reflejar el avance real del Sprint.
 
 <img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 34 09 PM" src="https://github.com/user-attachments/assets/80760891-c605-4a1b-84d6-6fe480b7e840" />
 
-## Historias de usuario detalladas del Sprint 2
+## Historias de usuario detalladas del Sprint 3
 
-[Link a historias de usuario del Sprint 2](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
+[Link a historias de usuario del Sprint 3](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
 
 ## Video con evidencias
 [Link del video en voicethread](https://voicethread.com/myvoice/thread/31802398)
