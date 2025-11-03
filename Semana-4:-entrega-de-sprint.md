@@ -160,4 +160,4 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 [Link a historias de usuario del Sprint 3](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
 
 ## Video con evidencias
-[Link del video en voicethread](https://voicethread.com/myvoice/thread/31802398)
+[Link del video en voicethread](https://voicethread.com/myvoice/thread/31863952/180375773)
