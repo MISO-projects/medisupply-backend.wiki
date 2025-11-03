@@ -63,7 +63,8 @@ En los enlaces asociados en la sección de evidencias de avance se pueden consul
 
 
 #### Coverage de la aplicación web
-<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/1d44bd5e-f42f-4355-9ac7-76805ce886a6" />
+
+<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 8 24 31 PM" src="https://github.com/user-attachments/assets/2d29fe58-d33c-4504-8056-fc6008bf6b33" />
 
 
 #### Coverage de la aplicación móvil
