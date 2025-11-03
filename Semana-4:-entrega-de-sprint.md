@@ -40,19 +40,19 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 
 ### Burndown chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 30 48 PM" src="https://github.com/user-attachments/assets/97bd7206-b770-4d17-8dfc-7081ceaeb673" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 52 48 PM" src="https://github.com/user-attachments/assets/938a9cef-b173-4dec-acb0-b4d9f0d83a62" />
 
 ### Velocity chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-10-19 at 9 31 34 PM" src="https://github.com/user-attachments/assets/54b41554-8203-463f-882d-9e57defd31bd" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 53 44 PM" src="https://github.com/user-attachments/assets/65558221-b5e9-4dd9-a717-16924978f2cc" />
 
 ### Business value chart
 
-<img width="80%" height="auto" alt="Screenshot 2025-11-02 at 7 32 12 PM" src="https://github.com/user-attachments/assets/3fa368bb-e7af-4075-b99b-7580533a98d7" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 32 12 PM" src="https://github.com/user-attachments/assets/3fa368bb-e7af-4075-b99b-7580533a98d7" />
 
 ### Release burndown chart
 
-<img width="80%" height="auto" alt="Screenshot 2025-11-02 at 7 36 34 PM" src="https://github.com/user-attachments/assets/c02e8bf7-f8e4-46ab-8a57-99d119065845" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 36 34 PM" src="https://github.com/user-attachments/assets/c02e8bf7-f8e4-46ab-8a57-99d119065845" />
 
 ### Codecoverage chart
 #### Coverage de los servicios backend
