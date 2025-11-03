@@ -76,18 +76,50 @@ Se implementó una prueba de integración correspondiente al flujo **pedido → 
 </details>
 
 
-En los enlaces asociados en la sección de evidencias de avance se pueden consultar los resultados de las ejecuciones de pruebas.
-
 #### Coverage de los servicios backend
 Mediante la ejecución del script [run_tests_coverage.sh](https://github.com/MISO-projects/medisupply-backend/blob/main/run_tests_coverage.sh) se genera el siguiente reporte de coverage:
 
 [coverage-backend.pdf](https://github.com/user-attachments/files/23294758/coverage-backend.pdf)
+
+#### Pruebas unitarias frontend
+Las pruebas unitarias para la aplicación Angular se ejecutan también en el pipeline
+
+<details>
+<summary>CLICK PARA EXPANDIR EVIDENCIA DE EJECUCIÓN</summary>
+
+[Pruebas unitarias ejecutadas para pull requests](https://github.com/MISO-projects/medisupply-web/actions/workflows/main-ci.yml)
+
+<img alt="image" src="https://github.com/user-attachments/assets/70e08321-0db1-4b12-b25b-5b8a458ae7c7" />
+
+[Ejecución de pruebas de PR específico](https://github.com/MISO-projects/medisupply-web/actions/runs/18999766502/job/54264802138)
+
+<img alt="image" src="https://github.com/user-attachments/assets/df3bbbea-fa2f-405a-b535-f05080253b8f" />
+
+
+</details>
 
 
 #### Coverage de la aplicación web
 Este coverage se genera ejecutando el comando `ng test --code-coverage --no-watch --browsers=ChromeHeadless`
 
 [coverage-web.pdf](https://github.com/user-attachments/files/23294760/coverage-web.pdf)
+
+
+#### Pruebas unitarias app movil
+Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipeline
+
+<details>
+<summary>CLICK PARA EXPANDIR EVIDENCIA DE EJECUCIÓN</summary>
+
+[Pruebas unitarias ejecutadas para pull requests](https://github.com/MISO-projects/medisupply-mobile/actions/workflows/ci-tests.yml)
+
+<img alt="image" src="https://github.com/user-attachments/assets/dcd8daf6-9c51-4d80-9d6b-ee99f489cae9" />
+
+[Ejecución específica](https://github.com/MISO-projects/medisupply-mobile/actions/runs/19002892467/job/54272105927)
+
+<img alt="image" src="https://github.com/user-attachments/assets/13683af2-f028-4260-98e9-66566610793b" />
+
+</details>
 
 
 #### Coverage de la aplicación móvil
