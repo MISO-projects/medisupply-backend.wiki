@@ -32,9 +32,12 @@ utilizando los archivos de configuración de Kubernetes en el repositorio. La si
 <img width="50%" alt="thrunk" src="https://github.com/user-attachments/assets/6ae882ad-e91b-4a25-9a13-b6158c76c0e5" />
 
 ### Ejecución de pruebas
-Para este sprint se consideraron únicamente pruebas unitarias, de acuerdo a la estrategia de pruebas.
-Las pruebas unitarias se ejecutan en el pull request para verificar que el cambio no rompa la funcionalidad existente.
-El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados en la sección de evidencias de avance se pueden ver las pruebas unitarias.
+Para este sprint se consideraron pruebas unitarias y una prueba de integración, de acuerdo con la estrategia de pruebas.
+
+Las pruebas unitarias se ejecutan automáticamente en cada pull request para verificar que los cambios no rompan la funcionalidad existente; el merge se bloquea si alguna prueba falla.
+
+Además, se implementó una prueba de integración correspondiente al flujo **pedido → inventario**, con el objetivo de validar el descuento de stock y la trazabilidad mínima en la base de datos tras la creación de un pedido.
+En los enlaces asociados en la sección de evidencias de avance se pueden consultar los resultados de las ejecuciones de pruebas.
 
 ## Evidencias de cierre sprint
 
