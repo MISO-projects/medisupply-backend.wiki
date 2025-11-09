@@ -10,6 +10,10 @@ En los siguientes links se pueden ver las evidencias de la integración continua
 - [Integración continua](https://github.com/MISO-projects/medisupply-web/actions/workflows/main-ci.yml)
 - [Despliegue continuo](https://github.com/MISO-projects/medisupply-web/actions/workflows/deploy-gke.yml)
 
+#### Mobile
+- [Integración continua](https://github.com/MISO-projects/medisupply-mobile/actions/workflows/ci-tests.yml)
+- [Despliegue continuo](https://github.com/MISO-projects/medisupply-mobile/actions/workflows/cd-deploy.yml)
+
 ### Sprint Backlog y asignación por integrante
 Se puede ver la asignación de tareas y la puntuación respectiva en el [tablero del proyecto](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1)
 
