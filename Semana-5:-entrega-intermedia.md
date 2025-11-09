@@ -48,7 +48,7 @@ Durante el transcurso del sprint se crearan las pruebas de integración entre el
 
 ### Burndown chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-10-26 at 6 14 47 PM" src="https://github.com/user-attachments/assets/f223eb6f-d85d-4ea3-9e54-20209556c0f6" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-09 at 4 48 31 PM" src="https://github.com/user-attachments/assets/b08f06f5-5176-41d2-8e87-fbc9bef1099d" />
 
 ### Velocity chart
 
