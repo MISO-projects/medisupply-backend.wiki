@@ -45,6 +45,8 @@ El merge se bloquea si no pasan las pruebas unitarias. En los enlaces asociados 
 
 - [Ejecución de pruebas unitarias para integración continua backend](https://github.com/MISO-projects/medisupply-backend/actions/workflows/ci-tests.yml)
 - [Ejecución de pruebas unitarias para integración continua frontend](https://github.com/MISO-projects/medisupply-web/actions/workflows/main-ci.yml)
+- [Ejecución de pruebas unitarias para integración continua app mobile](https://github.com/MISO-projects/medisupply-mobile/actions/workflows/ci-tests.yml)
+
 
 Durante el transcurso del sprint se crearan las pruebas de integración entre el servicio de pedido e inventario
 
