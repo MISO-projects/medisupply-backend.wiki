@@ -87,22 +87,6 @@ Las alertas de severidad ALTA y CRITICA se envían por email automáticamente co
   - Detalles del evento (operación, usuario, IP, timestamp)
   - Información adicional (metadatos)
 
-### Configuración de Emails
-
-Los destinatarios pueden configurar qué severidades desean recibir:
-
-```json
-{
-  "severidades_minimas": ["ALTA", "CRITICA"]
-}
-```
-
-Opciones:
-- `["BAJA", "MEDIA", "ALTA", "CRITICA"]` - Todas
-- `["MEDIA", "ALTA", "CRITICA"]` - Media y superiores
-- `["ALTA", "CRITICA"]` - Solo altas y críticas (recomendado)
-- `["CRITICA"]` - Solo críticas
-
 ## Dashboard
 
 ### Estadísticas Disponibles
