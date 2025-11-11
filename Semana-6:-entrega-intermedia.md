@@ -42,32 +42,32 @@ Sistema automatizado de auditoría y detección de patrones sospechosos en las o
 
 ## Patrones Detectados
 
-### 1. AJUSTE_MASIVO
+1. AJUSTE_MASIVO
 - **Descripción**: Múltiples ajustes en corto tiempo por el mismo usuario
 - **Umbral**: 5+ ajustes en 30 minutos
 - **Severidad**: ALTA
 
-### 2. ELIMINACION_SOSPECHOSA
+2. ELIMINACION_SOSPECHOSA
 - **Descripción**: Eliminación de grandes cantidades de stock
 - **Umbral**: Cantidad > 100 unidades
 - **Severidad**: CRITICA
 
-### 3. ACTIVIDAD_NOCTURNA
+3. ACTIVIDAD_NOCTURNA
 - **Descripción**: Operaciones fuera del horario laboral
 - **Umbral**: Operaciones entre 22:00 - 06:00
 - **Severidad**: MEDIA
 
-### 4. CAMBIO_ESTADO_RAPIDO
+4. CAMBIO_ESTADO_RAPIDO
 - **Descripción**: Cambios de estado frecuentes del mismo lote
 - **Umbral**: 3+ cambios en 1 hora
 - **Severidad**: ALTA
 
-### 5. DISMINUCION_SOSPECHOSA
+5. DISMINUCION_SOSPECHOSA
 - **Descripción**: Disminución significativa de stock
 - **Umbral**: Reducción > 50% y > 50 unidades
 - **Severidad**: ALTA
 
-### 6. MULTIPLES_PRODUCTOS_MODIFICADOS
+6. MULTIPLES_PRODUCTOS_MODIFICADOS
 - **Descripción**: Muchos productos modificados por un usuario en poco tiempo
 - **Umbral**: 10+ productos diferentes en 1 hora
 - **Severidad**: MEDIA
