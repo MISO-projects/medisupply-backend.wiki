@@ -91,7 +91,7 @@ Durante el transcurso del sprint se crearan las pruebas de integración entre el
 https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
 
 ## Video con evidencias
-[Link del video en voicethread](https://voicethread.com/myvoice/thread/31893877)
+[Link del video en voicethread](https://voicethread.com/myvoice/thread/31922956)
 
 
 
