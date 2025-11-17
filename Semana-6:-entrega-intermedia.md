@@ -81,7 +81,8 @@ Durante el transcurso del sprint se crearan las pruebas de integración entre el
 
 ### Velocity chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-11-16 at 8 02 40 PM" src="https://github.com/user-attachments/assets/11a1252a-6844-4d83-b68c-fac5173a571c" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-16 at 8 15 59 PM" src="https://github.com/user-attachments/assets/a09a8f14-08b6-4885-955d-962e8be8e31f" />
+c-fac5173a571c" />
 
 ### Business value chart
 
