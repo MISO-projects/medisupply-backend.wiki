@@ -1,5 +1,3 @@
-# Sistema de Detección de Alertas Sospechosas en Inventario
-
 ## Descripción
 
 Sistema automatizado de auditoría y detección de patrones sospechosos en las operaciones de inventario. Genera alertas en tiempo real cuando detecta actividades que podrían indicar manipulación o errores graves.
