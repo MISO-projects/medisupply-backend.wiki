@@ -62,7 +62,7 @@ Durante el transcurso del sprint se crearan las pruebas de integración entre el
 
 ### Business value chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-11-09 at 4 43 00 PM" src="https://github.com/user-attachments/assets/4051bee8-dd76-405b-8034-557993ff0d00" />
+<img width="100%" height="auto" alt="Screenshot 2025-11-16 at 8 03 24 PM" src="https://github.com/user-attachments/assets/7f32866f-1fe3-4e69-9902-da3b46b8605f" />
 
 ## Sistema de Detección de Alertas Sospechosas en Inventario
 
