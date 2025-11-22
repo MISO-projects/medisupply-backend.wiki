@@ -130,7 +130,7 @@ Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipe
 
 ### Burndown chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 52 48 PM" src="https://github.com/user-attachments/assets/938a9cef-b173-4dec-acb0-b4d9f0d83a62" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/7ace93a7-d110-47a4-9279-209b561fab83" />
 
 ### Velocity chart
 
