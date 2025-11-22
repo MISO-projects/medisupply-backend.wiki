@@ -134,7 +134,7 @@ Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipe
 
 ### Velocity chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 53 44 PM" src="https://github.com/user-attachments/assets/65558221-b5e9-4dd9-a717-16924978f2cc" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/de522baf-093c-43b4-ab36-f06bda496aba" />
 
 ### Business value chart
 
