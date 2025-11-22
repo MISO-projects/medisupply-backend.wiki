@@ -61,12 +61,12 @@ En la siguiente sección se pueden observar las evidencias de la integración y 
 <img alt="image" src="https://github.com/user-attachments/assets/f6098f90-21e8-403a-93d2-d248e097de6f" />
 </details>
 
-### Ejecución de pruebas
+## Ejecución de pruebas
 Para este sprint se siguieron agregando pruebas unitarias y se mejoraron las pruebas de integración para cubrir un flujo más extenso.
 
 Las pruebas unitarias se ejecutan automáticamente en cada pull request para verificar que los cambios no rompan la funcionalidad existente; el merge se bloquea si alguna prueba falla.
 
-#### Pruebas unitarias backend
+### Pruebas unitarias backend
 Todos los pull request ejecutan las pruebas, a continuación se agrega evidencia de un caso puntual, se puede acceder a los enlaces para visualizar la ejecución en el pipeline, las imágenes se agregan como soporte visual.
 
 <details>
@@ -84,7 +84,7 @@ Todos los pull request ejecutan las pruebas, a continuación se agrega evidencia
 
 </details>
 
-#### Pruebas de integración backend
+### Pruebas de integración backend
 Se implementó una prueba de integración correspondiente al flujo **crear vendedor → crear proveedor → crear producto → crear inventario → crear cliente → crear orden → verificar orden → crear conductor → crear vehículo → crear ruta**, con el objetivo de validar el flujo completo de todos los pasos necesarios para crear un pedido y una ruta de entrega.
 
 <details>
@@ -105,12 +105,12 @@ Se implementó una prueba de integración correspondiente al flujo **crear vende
 </details>
 
 
-#### Coverage de los servicios backend
+### Coverage de los servicios backend
 Mediante la ejecución del script [run_tests_coverage.sh](https://github.com/MISO-projects/medisupply-backend/blob/main/run_tests_coverage.sh) se genera el siguiente reporte de coverage:
 
 [test-coverage-backend.pdf](https://github.com/user-attachments/files/23692105/test-coverage-backend.pdf)
 
-#### Pruebas unitarias frontend
+### Pruebas unitarias frontend
 Las pruebas unitarias para la aplicación Angular se ejecutan también en el pipeline
 
 <details>
@@ -125,13 +125,13 @@ Las pruebas unitarias para la aplicación Angular se ejecutan también en el pip
 </details>
 
 
-#### Coverage de la aplicación web
+### Coverage de la aplicación web
 Este coverage se genera ejecutando el comando `ng test --code-coverage --no-watch --browsers=ChromeHeadless`
 
 [test-coverage-web.pdf](https://github.com/user-attachments/files/23692163/test-coverage-web.pdf)
 
 
-#### Pruebas unitarias app movil
+### Pruebas unitarias app movil
 Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipeline
 
 <details>
@@ -148,10 +148,14 @@ Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipe
 
 </details>
 
-#### Pruebas e2e 
+### Pruebas e2e 
 Se construyeron pruebas e2e para verificar el happy path. Estas pruebas se ejecutan con el script `./tests/e2e/run_e2e_tests.sh`
 
 [test-e2e.pdf](https://github.com/user-attachments/files/23692234/test-e2e.pdf)
+
+### Pruebas de accesibilidad
+
+Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [pruebas de accesiblidad](https://github.com/MISO-projects/medisupply-backend/wiki/Pruebas-de-accesibilidad)
 
 ## Evidencias de cierre sprint
 
