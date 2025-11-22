@@ -14,3 +14,5 @@
 
 [Semana 6: entrega intermedia](https://github.com/MISO-projects/medisupply-backend/wiki/Semana-6:-entrega-intermedia)
   * [Sistema de Detección de Alertas Sospechosas en Inventario](https://github.com/MISO-projects/medisupply-backend/wiki/Sistema-de-Detección-de-Alertas-Sospechosas-en-Inventario)
+
+[Semana 7: entrega de sprint](https://github.com/MISO-projects/medisupply-backend/wiki/Semana-7:-entrega-de-sprint)
