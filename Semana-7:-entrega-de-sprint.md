@@ -31,6 +31,26 @@ utilizando los archivos de configuración de Kubernetes en el repositorio. La si
 
 <img width="50%" alt="thrunk" src="https://github.com/user-attachments/assets/6ae882ad-e91b-4a25-9a13-b6158c76c0e5" />
 
+En la siguiente sección se pueden observar las evidencias de la integración y despliegue continuo de las feature trabajadas en este sprint:
+
+<details>
+<summary>CLICK PARA EXPANDIR EVIDENCIA DE EJECUCIÓN</summary>
+
+[Ejecuciones Pipeline CI/CD backend](https://github.com/MISO-projects/medisupply-backend/actions?query=branch%3Amain)
+
+<img alt="image" src="https://github.com/user-attachments/assets/881f15ac-5153-42bb-ad75-b23da8a302ed" />
+<img alt="image" src="https://github.com/user-attachments/assets/2895231c-3de6-46d7-ba01-cf3cd70006f1" />
+
+
+[Ejecuciones Pipeline CI/CD web](https://github.com/MISO-projects/medisupply-web/actions?query=branch%3Amain)
+<img alt="image" src="https://github.com/user-attachments/assets/4d7f0368-2c1d-4195-a89e-37115c978ce9" />
+
+
+[Ejecuciones Pipeline CI/CD mobile](https://github.com/MISO-projects/medisupply-mobile/actions?query=branch%3Amaster)
+<img alt="image" src="https://github.com/user-attachments/assets/f6098f90-21e8-403a-93d2-d248e097de6f" />
+
+</details>
+
 ### Ejecución de pruebas
 Para este sprint se consideraron pruebas unitarias y una prueba de integración, de acuerdo con la estrategia de pruebas.
 
