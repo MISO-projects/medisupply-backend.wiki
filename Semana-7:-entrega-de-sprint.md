@@ -142,7 +142,7 @@ Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipe
 
 ### Release burndown chart
 
-<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 36 34 PM" src="https://github.com/user-attachments/assets/c02e8bf7-f8e4-46ab-8a57-99d119065845" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0fb86cc1-1ef7-4ce4-a332-14a749db62bd" />
 
 ## Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
