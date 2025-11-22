@@ -65,20 +65,17 @@ Todos los pull request ejecutan las pruebas, a continuación se agrega evidencia
 
 [Pruebas ejecutadas para pull requests](https://github.com/MISO-projects/medisupply-backend/actions/workflows/ci-tests.yml)
 
-<img alt="image" src="https://github.com/user-attachments/assets/2d6794e9-8f88-4612-b817-50c54bd16066" />
+<img alt="image" src="https://github.com/user-attachments/assets/a9f49dcb-0e5b-4123-930c-2206b1c7055b" />
 
-[Ejecución específica pruebas PR registro de visitas](https://github.com/MISO-projects/medisupply-backend/actions/runs/19019868720)
+[Ejecución específica pruebas PR auditoría de movimientos](https://github.com/MISO-projects/medisupply-backend/actions/runs/19596899913/job/56122718940)
 
-<img alt="image" src="https://github.com/user-attachments/assets/907a5fc2-405c-4f72-a678-4d8aa2398743" />
+<img alt="image" src="https://github.com/user-attachments/assets/606d80c3-e11c-400d-91f6-6d5f1bc6af56" />
 
-[Ejecución pruebas sobre servicio de clientes](https://github.com/MISO-projects/medisupply-backend/actions/runs/19019868720/job/54313178770)
-
-<img alt="image" src="https://github.com/user-attachments/assets/232eb3ce-6e01-469f-8a23-fe1dde2ad061" />
 
 </details>
 
 #### Pruebas de integración backend
-Se implementó una prueba de integración correspondiente al flujo **pedido → inventario**, con el objetivo de validar el descuento de stock y la trazabilidad mínima en la base de datos tras la creación de un pedido.
+Se implementó una prueba de integración correspondiente al flujo **crear vendedor → crear proveedor → crear producto → crear inventario → crear cliente → crear orden → verificar orden → crear conductor → crear vehículo → crear ruta**, con el objetivo de validar el flujo completo de todos los pasos necesarios para crear un pedido y una ruta de entrega.
 
 <details>
 <summary>CLICK PARA EXPANDIR EVIDENCIA DE EJECUCIÓN</summary>
@@ -86,11 +83,17 @@ Se implementó una prueba de integración correspondiente al flujo **pedido → 
 
 [Pruebas de integración ejecutadas para pull requests](https://github.com/MISO-projects/medisupply-backend/actions/workflows/ci-integration-tests.yml)
 
-<img alt="image" src="https://github.com/user-attachments/assets/951588c6-d5e2-4d5a-9794-11125a1de1a9" />
+<img alt="image" src="https://github.com/user-attachments/assets/e12c3858-a675-4e76-8845-77f93f10ed45" />
 
-[Ejecución prueba de integración servicio pedido -> inventario](https://github.com/MISO-projects/medisupply-backend/actions/runs/19020068853/job/54313666968)
 
-<img alt="image" src="https://github.com/user-attachments/assets/267d21cb-9447-4846-b233-2655304f73f4" />
+[Ejecución prueba de integración completa](https://github.com/MISO-projects/medisupply-backend/actions/runs/19600754223/job/56131928786#step:15:208)
+
+<img alt="image" src="https://github.com/user-attachments/assets/37e88c14-4b82-4317-89c7-0c5423cab3a5" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/e3c9e655-f03d-41f0-b37c-0e1ebcb42d35" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/8f1f0de2-51fd-4c39-bf6d-4599f5bf971a" />
+
 
 
 </details>
@@ -99,7 +102,7 @@ Se implementó una prueba de integración correspondiente al flujo **pedido → 
 #### Coverage de los servicios backend
 Mediante la ejecución del script [run_tests_coverage.sh](https://github.com/MISO-projects/medisupply-backend/blob/main/run_tests_coverage.sh) se genera el siguiente reporte de coverage:
 
-[coverage-backend.pdf](https://github.com/user-attachments/files/23294758/coverage-backend.pdf)
+[test-coverage-backend.pdf](https://github.com/user-attachments/files/23692105/test-coverage-backend.pdf)
 
 #### Pruebas unitarias frontend
 Las pruebas unitarias para la aplicación Angular se ejecutan también en el pipeline
@@ -109,12 +112,9 @@ Las pruebas unitarias para la aplicación Angular se ejecutan también en el pip
 
 [Pruebas unitarias ejecutadas para pull requests](https://github.com/MISO-projects/medisupply-web/actions/workflows/main-ci.yml)
 
-<img alt="image" src="https://github.com/user-attachments/assets/70e08321-0db1-4b12-b25b-5b8a458ae7c7" />
+<img width="1283" height="1017" alt="image" src="https://github.com/user-attachments/assets/b478cd28-c543-41ea-9751-47d241f1ca83" />
 
-[Ejecución de pruebas de PR específico](https://github.com/MISO-projects/medisupply-web/actions/runs/18999766502/job/54264802138)
-
-<img alt="image" src="https://github.com/user-attachments/assets/df3bbbea-fa2f-405a-b535-f05080253b8f" />
-
+[Ejecución de pruebas de PR específico](https://github.com/MISO-projects/medisupply-web/actions/runs/19187164181/job/54855957916#step:7:599)
 
 </details>
 
