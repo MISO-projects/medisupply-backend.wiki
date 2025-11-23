@@ -1,3 +1,15 @@
+# Proyecto MediSupply - Grupo 10
+
+## Integrantes
+
+| Nombre | Email |
+|--------|--------|
+| Andrea Villamizar | af.villamizarr1@uniandes.edu.co |
+| Alejandro Peña | ja.penat1@uniandes.edu.co |
+| Romel Palomino | r.palominoj@uniandes.edu.co |
+| Zamir Narro | j.narro@uniandes.edu.co |
+
+
 ## Sprint 1
 
 [Semana 2: entrega de sprint](https://github.com/MISO-projects/medisupply-backend/wiki/Semana-2:-entrega-de-sprint)
