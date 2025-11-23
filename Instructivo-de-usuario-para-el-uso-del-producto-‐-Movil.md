@@ -34,6 +34,7 @@ Este módulo está diseñado para asistir al vendedor en su trabajo de campo, op
 <img width="297" height="661" alt="registrar-visita" src="https://github.com/user-attachments/assets/3afb2fb2-7015-40c4-988e-d03d74f6f858" />
 <img width="300" height="663" alt="registrar-visita2" src="https://github.com/user-attachments/assets/45e1eaeb-03e7-49a8-8019-a70df900d0ac" />
 <img width="296" height="659" alt="registrar-visita3" src="https://github.com/user-attachments/assets/ec307b69-1a90-47b9-9b95-64fa88c3c3ad" />
+<img width="299" height="660" alt="generacion-recomendacion" src="https://github.com/user-attachments/assets/00bc1d8f-a023-46a6-a9e6-16cdb5db1829" />
 <img width="299" height="660" alt="registrar-visita4" src="https://github.com/user-attachments/assets/79a80ecd-0fa4-48ea-87be-13548ed166e1" />
 
 * **Cancelar visita:** Opción para marcar una visita como "No Realizada". El sistema solicitará obligatoriamente un motivo de cancelación (ej: "Cliente cerrado", "Falta de tiempo") para fines de auditoría y reprogramación automática.
