@@ -102,14 +102,16 @@ Apoya la planificación y ejecución de rutas de entrega.
 <br>
 
 * **Listado de rutas:**
-  Muestra las rutas generadas, indicando camión asignado, pedidos y tiempos estimados de entrega.
-  IMAGEN
+  Muestra las rutas generadas, indicando camión y conductor asignado, fecha y paradas de entrega.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/47decc3a-d96e-4bc2-98c5-043f49d648a2" />
 
 <br>
 
 * **Creación de ruta:**
   Formulario para generar rutas manualmente o complementarlas, considerando restricciones como cadena de frío o zonas especiales.
-  IMAGEN
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/d348a4cd-62aa-4f02-8a1b-5beb06617f79" />
 
 ---
 
@@ -120,14 +122,16 @@ Permite consultar y administrar inventarios en tiempo real.
 <br>
 
 * **Consulta de inventario:**
-  Vista que muestra las existencias actuales por bodega, lote, condición de almacenamiento, fecha de vencimiento y estado del producto.
-  IMAGEN
+  Vista que muestra las existencias actuales por bodega, lote, condición de almacenamiento y fecha de vencimiento del producto.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/eb34aa2b-786d-4fdc-9903-5e889d34e9e5" />
 
 <br>
 
-* **Registro de movimiento (ingreso/salida):**
-  Formulario para registrar entradas, salidas o ajustes de inventario con trazabilidad completa.
-  IMAGEN
+* **Registro de ingreso:**
+  Formulario para registrar entradas de inventario con trazabilidad completa.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/b90c41b9-9cee-4d83-863f-c5bdbc8636a8" />
 
 ---
 
