@@ -210,5 +210,8 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 ## 4. Tablero del proyecto
 https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
 
+[Listado historias completadas Jira](https://medisupply-miso.atlassian.net/issues/?jql=type%20%3D%20Story%20AND%20project%20%3D%20MEDSUP%20AND%20status%20%3D%20Finalizado%20AND%20statuscategory%20%3D%20Complete%0AORDER%20BY%20updated%20DESC%2C%20%22cf%5B10020%5D%22%20ASC)
+
+
 ## 5. Video con evidencias
 [Link del video en voicethread](https://voicethread.com/myvoice/thread/31863952/180375773)
