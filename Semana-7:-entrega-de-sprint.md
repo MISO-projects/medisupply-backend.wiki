@@ -195,11 +195,13 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 
 ## 3. Documentación del producto final
 
-* [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
+### [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
 
-* [Instructivo de usuario para el uso del producto ‐ Web](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Web)
+### Instructivo de usuario para el uso del producto
 
-* [Instructivo de usuario para el uso del producto ‐ Movil](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Movil)
+* [Instructivo Web](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Web)
+
+* [Instructivo Movil](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Movil)
 
 ## 4. Tablero del proyecto
 https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
