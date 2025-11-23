@@ -137,14 +137,15 @@ Permite consultar y administrar inventarios en tiempo real.
 
 # **Módulo de Reportes de Venta**
 
-Vista de análisis comercial que consolida ventas por producto, zona, vendedor o periodo.
+Vista de análisis comercial que consolida ventas de vendedores por zona y periodo.
 
 <br>
 
 * **Reportes con filtros:**
-  Permite filtrar por región, vendedor, institución, fecha y categoría de producto. Los datos se presentan en tablas y gráficos dinámicos.
-  (No incluye formulario de creación.)
-  IMAGEN
+  Permite filtrar por zona y período de fechas. Los datos se presentan en tabla.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/bd019bf3-abe2-4c3b-a8d6-3467d68e97f9" />
+
 
 ---
 
@@ -155,10 +156,11 @@ Panel donde se concentran todas las alertas generadas automáticamente por el si
 <br>
 
 * **Dashboard de alertas:**
-  Presenta notificaciones sobre operaciones sospechosas, intentos de acceso no permitido, duplicación de pedidos u otras anomalías detectadas por el módulo de seguridad y auditoría.
-  (No incluye formulario de creación.)
-  IMAGEN
+  Presenta notificaciones sobre operaciones sospechosas de inventario, u otras anomalías detectadas por el módulo de seguridad y auditoría.
 
----
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/42ab94cb-d33b-4100-ad6d-7ea74c821b99" />
 
-Si quieres, puedo generar **la versión final en estilo documento académico**, o **ponerlo en formato PDF**, o incluso producir **una versión más breve para anexos**.
+* **Configuración de alertas:**
+  Permite configurar alertas dirigidas a diferentes destinatarios, según nivel de severidad de la alerta. 
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/a9b18e17-2164-42af-a332-b62f088d86bd" />
