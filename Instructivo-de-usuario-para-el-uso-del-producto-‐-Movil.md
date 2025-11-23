@@ -64,8 +64,16 @@ Este módulo permite a hospitales y clínicas autogestionar sus necesidades de a
 iento.
 
 * **Creación de pedido:** Catálogo digital (e-commerce) donde el cliente puede buscar insumos médicos, ver disponibilidad, agregarlos y enviar la orden de pedido directamente a MediSupply sin esperar la visita de un vendedor.
+<img width="443" height="951" alt="cliente-crear-predido" src="https://github.com/user-attachments/assets/fd91bc33-1e80-4c1f-91f1-9b2e74d5c33d" />
+<img width="439" height="943" alt="cliente-crear-pedido1" src="https://github.com/user-attachments/assets/6995f005-cb66-40b4-85e9-e05c27081f3c" 
+<img width="443" height="949" alt="cliente-crear-pedido2" src="https://github.com/user-attachments/assets/bc93a2fc-d310-460e-bcf9-e2bdb2264e26" />
+/>
 
 * **Consulta de entregas programadas:** Vista de calendario o listado que informa al cliente las fechas y franjas horarias estimadas en las que llegarán los camiones de reparto con sus pedidos confirmados.
+<img width="444" height="949" alt="entregas" src="https://github.com/user-attachments/assets/c5d00d96-0910-4b4b-96f9-ef6e5cdf9765" />
+<img width="443" height="947" alt="detalle-entregas" src="https://github.com/user-attachments/assets/4f9bd30b-c2aa-4ab0-b525-dbb09a4cd929" />
+<img width="442" height="947" alt="detalle-entregas1" src="https://github.com/user-attachments/assets/7c9de195-73bd-4822-aa45-c780689c2847" />
 
 * **Consulta de estado de pedido:** Permite el seguimiento en tiempo real del ciclo de vida de una orden (ej: "Recibido", "En preparación", "En ruta", "Entregado"), brindando transparencia sobre el proceso logístico.
 
+<img width="441" height="942" alt="Captura de pantalla 2025-11-22 a las 8 17 39 p  m" src="https://github.com/user-attachments/assets/4a9883c8-dd19-4842-9a8d-2dc9b646bea6" />
