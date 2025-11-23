@@ -153,6 +153,9 @@ Se construyeron pruebas e2e para verificar el happy path. Estas pruebas se ejecu
 
 [test-e2e.pdf](https://github.com/user-attachments/files/23692234/test-e2e.pdf)
 
+### Pruebas de carga
+Se realizaron pruebas de carga sobre los servicios que conforman el componente de órdenes utilizando K6. Los resultados se detallan en el documento de [pruebas de carga](https://github.com/MISO-projects/medisupply-backend/wiki/Pruebas-de-carga)
+
 ### Pruebas de accesibilidad
 
 Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [pruebas de accesiblidad](https://github.com/MISO-projects/medisupply-backend/wiki/Pruebas-de-accesibilidad)
