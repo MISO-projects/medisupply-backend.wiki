@@ -187,13 +187,13 @@ Este coverage se genera ejecutando el comando `ng test --code-coverage --no-watc
 ### f) Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
 
-* Es necesario validar las dependencias entre HU previo a la asignación.
-* Mejorar la coordinación con el tutor para las reuniones de demo.
-* Ser más explícitos con los entregables de la semana.
+* La comunicación constante y colaboración entre compañeros fue una de las fortalezas clave del equipo.
+* Es importante verificar tareas que pueden tener una misma dependencias común para evitar implementaciones similares en paralelo
+* Mejorar las evidencias de los pull request para facilitar su revisión y entendimiento
 * Es necesario evitar dejar desarrollos y PRs para la última semana y asegurarse de incluir las pruebas unitarias desde el inicio.
-* Se mantendrá la comunicación constante y colaboración entre compañeros como fortaleza clave del equipo.
 
-<img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 34 09 PM" src="https://github.com/user-attachments/assets/80760891-c605-4a1b-84d6-6fe480b7e840" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/bfb68c4a-1038-45af-88f7-ccd86151f61b" />
 
 ## 3. Documentación del producto final
 
