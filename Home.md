@@ -17,4 +17,5 @@
 
 [Semana 7: entrega de sprint](https://github.com/MISO-projects/medisupply-backend/wiki/Semana-7:-entrega-de-sprint)
   * [Pruebas de accesibilidad](https://github.com/MISO-projects/medisupply-backend/wiki/Pruebas-de-accesibilidad)
+  * [Pruebas de carga](https://github.com/MISO-projects/medisupply-backend/wiki/Pruebas-de-carga)
   * [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
