@@ -106,12 +106,6 @@ Se implementó una prueba de integración correspondiente al flujo **crear vende
 
 </details>
 
-
-#### Coverage de los servicios backend
-Mediante la ejecución del script [run_tests_coverage.sh](https://github.com/MISO-projects/medisupply-backend/blob/main/run_tests_coverage.sh) se genera el siguiente reporte de coverage:
-
-[test-coverage-backend.pdf](https://github.com/user-attachments/files/23692105/test-coverage-backend.pdf)
-
 #### Pruebas unitarias frontend
 Las pruebas unitarias para la aplicación Angular se ejecutan también en el pipeline
 
@@ -125,13 +119,6 @@ Las pruebas unitarias para la aplicación Angular se ejecutan también en el pip
 [Ejecución de pruebas de PR específico](https://github.com/MISO-projects/medisupply-web/actions/runs/19187164181/job/54855957916#step:7:599)
 
 </details>
-
-
-#### Coverage de la aplicación web
-Este coverage se genera ejecutando el comando `ng test --code-coverage --no-watch --browsers=ChromeHeadless`
-
-[test-coverage-web.pdf](https://github.com/user-attachments/files/23692163/test-coverage-web.pdf)
-
 
 #### Pruebas unitarias app movil
 Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipeline
@@ -182,6 +169,16 @@ Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0fb86cc1-1ef7-4ce4-a332-14a749db62bd" />
 
 ### e) Code coverage 
+
+* Coverage de los servicios backend
+Mediante la ejecución del script [run_tests_coverage.sh](https://github.com/MISO-projects/medisupply-backend/blob/main/run_tests_coverage.sh) se genera el siguiente reporte de coverage:
+
+[test-coverage-backend.pdf](https://github.com/user-attachments/files/23692105/test-coverage-backend.pdf)
+
+* Coverage de la aplicación web
+Este coverage se genera ejecutando el comando `ng test --code-coverage --no-watch --browsers=ChromeHeadless`
+
+[test-coverage-web.pdf](https://github.com/user-attachments/files/23692163/test-coverage-web.pdf)
 
 ### f) Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
