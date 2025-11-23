@@ -138,7 +138,9 @@ Las pruebas unitarias para la aplicación móvil se ejecutan también en el pipe
 </details>
 
 #### Pruebas e2e 
-Se construyeron pruebas e2e para verificar el happy path. Estas pruebas se ejecutan con el script `./tests/e2e/run_e2e_tests.sh`
+Se construyó una prueba e2e para verificar el happy path, tal como describe el [documento de la prueba](https://github.com/MISO-projects/medisupply-backend/wiki/Prueba-E2E).
+
+Estas pruebas se ejecutan con el script `./tests/e2e/run_e2e_tests.sh`
 
 [test-e2e.pdf](https://github.com/user-attachments/files/23692234/test-e2e.pdf)
 
