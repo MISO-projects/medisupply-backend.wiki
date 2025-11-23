@@ -1,3 +1,7 @@
+Para satisfacer los requerimientos de escalabilidad para el servicio de órdenes, se utilizó el patrón de arquitectura CQRS permitiendo soportar un aumento temporal de la capacidad de procesamiento de 100 a 400 órdenes por minuto durante 1 hora.
+
+Para verificar el cumplimiento del requerimiento se establecieron pruebas separadas para la creación de órdenes y la consulta de órdenes
+
 ## Creación de órdenes
 **Configuración de Prueba:**
 - Tasa de llegada constante: 7 iteraciones/segundo para tener un aproximado de ~400 órdenes por minuto
