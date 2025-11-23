@@ -1,5 +1,5 @@
 ## Introducción
-La aplicación móvil de MediSupply es una herramienta que ha sido diseñada para optimizar la gestión logística y comercial de suministros médicos.
+La aplicación móvil de **MediSupply** es una herramienta que ha sido diseñada para optimizar la gestión logística y comercial de suministros médicos.
 El presente documento sirve como guía paso a paso para los dos roles principales del sistema:
 * **Vendedores:** Para la gestión de rutas, visitas, inventarios y toma de pedidos.
 * **Clientes Institucionales:** Para la autogestión de pedidos y seguimiento de entregas.
@@ -9,31 +9,54 @@ El presente documento sirve como guía paso a paso para los dos roles principale
 Este módulo está diseñado para asistir al vendedor en su trabajo de campo, optimizando sus desplazamientos y facilitando el cierre de ventas.
 
 * **Inicio de sesión:** Permite al vendedor acceder a la aplicación de forma segura utilizando su correo electrónico y contraseña asignados. El sistema valida las credenciales y carga el perfil con los permisos correspondientes.
+<img width="303" height="661" alt="inicio-sesión" src="https://github.com/user-attachments/assets/bed481da-0f78-4349-b572-9eba7f5fc231" />
+
 
 * **Consulta de clientes asignados:** Muestra un listado completo de las instituciones y contactos que están bajo la responsabilidad del vendedor. Permite visualizar información clave como dirección, teléfono y estado del cliente.
+<img width="299" height="661" alt="consulta-clientes-asignados" src="https://github.com/user-attachments/assets/b6a8e36f-e5f1-4de6-905c-2272746824e5" />
 
 * **Consulta de inventario en tiempo real:** Herramienta crítica para la venta. Permite verificar la cantidad exacta de stock disponible de cualquier producto disponible en tiempo real, evitando la venta de productos agotados.
+<img width="298" height="660" alt="consulta-inventario" src="https://github.com/user-attachments/assets/0bdafe88-732f-40c1-9161-b08bf29ffeaa" />
 
-* **Localización de productos en bodega:** Funcionalidad que indica la ubicación física exacta (pasillo, estante, nivel) de un producto dentro del almacén principal y demás información relacionada al producto. Ideal para agilizar procesos de verificación física o alistamiento. Permite ver detalles técnicos, presentaciones y especificaciones de cada insumo médico.
+* **Localización de productos en bodega - Detalle del producto:** Funcionalidad que indica la ubicación física exacta (pasillo, estante, nivel) de un producto dentro del almacén principal y demás información relacionada al producto. Ideal para agilizar procesos de verificación física o alistamiento. Permite ver detalles técnicos, presentaciones y especificaciones de cada insumo médico.
+<img width="300" height="658" alt="detalle-producto" src="https://github.com/user-attachments/assets/f3b30a8f-84b5-44f1-bc5c-357023616a7d" />
+<img width="305" height="664" alt="detalle-producto2" src="https://github.com/user-attachments/assets/d4f0d91f-669d-482f-87c9-7bb48cba2c7d" />
 
 * **Lista de ruta óptima de las visitas programadas:** Despliega la agenda del día organizada inteligentemente. El sistema sugiere el orden de las visitas basándose en la ubicación geográfica para minimizar tiempos de desplazamiento y combustible.
+<img width="301" height="658" alt="lista-ruta-optima" src="https://github.com/user-attachments/assets/eeb0c8d3-6c03-45af-a599-27b2354dfdaa" />
+<img width="297" height="660" alt="lista-ruta-optima-estados" src="https://github.com/user-attachments/assets/8df91555-ad27-4200-a3a2-7bd55544f99c" />
 
 * **Detalle de la visita:** Al seleccionar una visita de la lista, se muestra información detallada: nombre de la institución, dirección (con opción de ver en mapa), contacto principal, hora programada y notas de visitas anteriores para contexto.
+<img width="299" height="659" alt="detalle-visita" src="https://github.com/user-attachments/assets/2de967b1-e8b5-4cd4-a94d-dfba7cce6016" />
+<img width="297" height="658" alt="detalle-visita2" src="https://github.com/user-attachments/assets/bf0dfef9-eff0-43b8-a5b6-cb519f26ee3d" />
 
 * **Registrar visita realizada** (con evidencia imagen/video): Formulario para finalizar una gestión. Permite ingresar observaciones, registrar la hora real de inicio/fin y, como novedad, adjuntar evidencia multimedia. El vendedor puede tomar una foto o grabar un video corto directamente desde la app (o cargarlo de la galería) para certificar la visita o mostrar necesidades del cliente.
+<img width="297" height="661" alt="registrar-visita" src="https://github.com/user-attachments/assets/3afb2fb2-7015-40c4-988e-d03d74f6f858" />
+<img width="300" height="663" alt="registrar-visita2" src="https://github.com/user-attachments/assets/45e1eaeb-03e7-49a8-8019-a70df900d0ac" />
+<img width="296" height="659" alt="registrar-visita3" src="https://github.com/user-attachments/assets/ec307b69-1a90-47b9-9b95-64fa88c3c3ad" />
+<img width="299" height="660" alt="registrar-visita4" src="https://github.com/user-attachments/assets/79a80ecd-0fa4-48ea-87be-13548ed166e1" />
 
 * **Cancelar visita:** Opción para marcar una visita como "No Realizada". El sistema solicitará obligatoriamente un motivo de cancelación (ej: "Cliente cerrado", "Falta de tiempo") para fines de auditoría y reprogramación automática.
+<img width="304" height="662" alt="cancelar-visita" src="https://github.com/user-attachments/assets/26854724-6916-44ad-8e72-abbef91624ec" />
 
 * **Generación de recomendación:** Sistema inteligente que gracias a LLM sugiere productos al vendedor para ofrecer a un cliente específico, basado en su historial de compras anterior o en productos complementarios a los que suele llevar, además de tener en cuenta las notas tomadas en visitas anteriores.
+<img width="299" height="660" alt="generacion-recomendacion" src="https://github.com/user-attachments/assets/87df3d34-62a5-4924-84bc-1f2b18aec8cd" />
 
 * **Creación de pedidos a los clientes asignados:** Flujo completo de venta donde el vendedor selecciona al cliente, agrega productos al carrito (verificando stock), define cantidades y confirma la orden de compra en nombre del cliente.
+
+* **Visualizar el estado de los pedidos creados por el vendedor:** Funcionalidad que ayuda a que el vendedor conozca el estado de los pedidos que ha realizado a sus clientes institucionales asignados.
+<img width="302" height="658" alt="lista-pedidos-creados" src="https://github.com/user-attachments/assets/d0d15cda-89b4-4c3e-adae-ee56bcca7c4a" />
+
 
 ### **Usuario con Rol 'Cliente Institucional'**
 Este módulo permite a hospitales y clínicas autogestionar sus necesidades de abastecimiento de manera autónoma.
 
 * **Registro/Creación de cliente institucional:** Formulario de autoservicio que permite a una nueva institución solicitar el alta en la plataforma, ingresando datos fiscales (NIT, Razón Social), dirección de entrega y contactos autorizados.
+<img width="297" height="656" alt="registro-cliente-institucional" src="https://github.com/user-attachments/assets/f625e519-07f0-4693-95aa-39c7de94e839" />
 
-* **Inicio de sesión:** Acceso seguro para los encargados de compras de la institución, permitiéndoles entrar a su panel privado de pedidos y seguimiento.
+* **Inicio de sesión:** Acceso seguro para los encargados de compras de la institución, permitiéndoles entrar a su panel privado de pedidos y seguim
+<img width="303" height="661" alt="inicio-sesión" src="https://github.com/user-attachments/assets/f9a3639a-60bd-4c8e-ada1-fb2638ad8e36" />
+iento.
 
 * **Creación de pedido:** Catálogo digital (e-commerce) donde el cliente puede buscar insumos médicos, ver disponibilidad, agregarlos y enviar la orden de pedido directamente a MediSupply sin esperar la visita de un vendedor.
 
