@@ -1,4 +1,4 @@
-## Evidencias de avance DevOps
+## 1. Evidencias de avance DevOps
 Se han realizado las configuraciones necesarias para la integración continua y el despliegue continuo de los servicios. 
 
 En los siguientes links se pueden ver las evidencias de la integración continua y el despliegue continuo:
@@ -161,7 +161,7 @@ Se realizaron pruebas de carga sobre los servicios que conforman el componente d
 Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [pruebas de accesiblidad](https://github.com/MISO-projects/medisupply-backend/wiki/Pruebas-de-accesibilidad)
 
 
-## Evidencias de cierre sprint
+## 2. Evidencias de cierre sprint
 
 ### Burndown chart
 
@@ -179,16 +179,7 @@ Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0fb86cc1-1ef7-4ce4-a332-14a749db62bd" />
 
-
-## Documentación del producto final
-
-* [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
-
-* [Instructivo de usuario para el uso del producto ‐ Web](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Web)
-
-* [Instructivo de usuario para el uso del producto ‐ Movil](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Movil)
-
-## Retrospectiva
+### Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
 
 * Es necesario validar las dependencias entre HU previo a la asignación.
@@ -198,6 +189,14 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 * Se mantendrá la comunicación constante y colaboración entre compañeros como fortaleza clave del equipo.
 
 <img width="100%" height="auto" alt="Screenshot 2025-11-02 at 7 34 09 PM" src="https://github.com/user-attachments/assets/80760891-c605-4a1b-84d6-6fe480b7e840" />
+
+## 3. Documentación del producto final
+
+* [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
+
+* [Instructivo de usuario para el uso del producto ‐ Web](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Web)
+
+* [Instructivo de usuario para el uso del producto ‐ Movil](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Movil)
 
 ## Tablero del proyecto
 https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
