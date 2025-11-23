@@ -44,6 +44,10 @@ Este módulo está diseñado para asistir al vendedor en su trabajo de campo, op
 <img width="299" height="660" alt="generacion-recomendacion" src="https://github.com/user-attachments/assets/87df3d34-62a5-4924-84bc-1f2b18aec8cd" />
 
 * **Creación de pedidos a los clientes asignados:** Flujo completo de venta donde el vendedor selecciona al cliente, agrega productos al carrito (verificando stock), define cantidades y confirma la orden de compra en nombre del cliente.
+<img width="296" height="658" alt="crear-pedido" src="https://github.com/user-attachments/assets/af3c4fd8-74d5-454b-b59a-d66ac1221f88" />
+<img width="293" height="656" alt="crear-pedido1" src="https://github.com/user-attachments/assets/74d6237b-0aa9-48d0-8a23-4e8b14b0e359" />
+<img width="294" height="651" alt="crear-pedido2" src="https://github.com/user-attachments/assets/8ff00cfd-7017-4473-862b-5073a3407eec" />
+<img width="297" height="654" alt="crear-pedido3" src="https://github.com/user-attachments/assets/3fd47c35-59dd-46c7-90e3-4178494ee609" />
 
 * **Visualizar el estado de los pedidos creados por el vendedor:** Funcionalidad que ayuda a que el vendedor conozca el estado de los pedidos que ha realizado a sus clientes institucionales asignados.
 <img width="302" height="658" alt="lista-pedidos-creados" src="https://github.com/user-attachments/assets/d0d15cda-89b4-4c3e-adae-ee56bcca7c4a" />
