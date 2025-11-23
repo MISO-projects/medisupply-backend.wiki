@@ -103,7 +103,7 @@ iento.
 <img width="443" height="951" alt="cliente-crear-predido" src="https://github.com/user-attachments/assets/fd91bc33-1e80-4c1f-91f1-9b2e74d5c33d" />
 <img width="439" height="943" alt="cliente-crear-pedido1" src="https://github.com/user-attachments/assets/6995f005-cb66-40b4-85e9-e05c27081f3c" 
 <img width="443" height="949" alt="cliente-crear-pedido2" src="https://github.com/user-attachments/assets/bc93a2fc-d310-460e-bcf9-e2bdb2264e26" />
-/>
+
 
 <br>
 
