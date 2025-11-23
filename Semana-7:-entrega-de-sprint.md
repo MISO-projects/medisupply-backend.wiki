@@ -63,6 +63,8 @@ En la siguiente sección se pueden observar las evidencias de la integración y 
 <img alt="image" src="https://github.com/user-attachments/assets/f6098f90-21e8-403a-93d2-d248e097de6f" />
 </details>
 
+[APK generado](https://github.com/MISO-projects/medisupply-mobile/actions/runs/19599382366)
+
 ### c) Ejecución de pruebas
 Para este sprint se siguieron agregando pruebas unitarias y se mejoraron las pruebas de integración para cubrir un flujo más extenso.
 
