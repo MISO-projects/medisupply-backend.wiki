@@ -1,6 +1,6 @@
 ## Introducción
 La aplicación móvil de **MediSupply** es una herramienta que ha sido diseñada para optimizar la gestión logística y comercial de suministros médicos.
-El presente documento sirve como guía paso a paso para los dos roles principales del sistema:
+El presente documento sirve como guía para los dos roles principales del sistema:
 * **Vendedores:** Para la gestión de rutas, visitas, inventarios y toma de pedidos.
 * **Clientes Institucionales:** Para la autogestión de pedidos y seguimiento de entregas.
 
