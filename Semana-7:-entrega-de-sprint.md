@@ -175,12 +175,12 @@ Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [
 * Coverage de los servicios backend
 Mediante la ejecución del script [run_tests_coverage.sh](https://github.com/MISO-projects/medisupply-backend/blob/main/run_tests_coverage.sh) se genera el siguiente reporte de coverage:
 
-[test-coverage-backend.pdf](https://github.com/user-attachments/files/23692105/test-coverage-backend.pdf)
+  [test-coverage-backend.pdf](https://github.com/user-attachments/files/23692105/test-coverage-backend.pdf)
 
 * Coverage de la aplicación web
 Este coverage se genera ejecutando el comando `ng test --code-coverage --no-watch --browsers=ChromeHeadless`
 
-[test-coverage-web.pdf](https://github.com/user-attachments/files/23692163/test-coverage-web.pdf)
+  [test-coverage-web.pdf](https://github.com/user-attachments/files/23692163/test-coverage-web.pdf)
 
 ### f) Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
