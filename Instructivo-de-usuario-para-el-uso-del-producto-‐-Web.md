@@ -68,27 +68,30 @@ Administración del equipo comercial y sus asignaciones.
 
 <br>
 
-* **Creación/Edición de vendedor:**
-  Formulario para registrar un nuevo vendedor o actualizar la información existente.
-  IMAGEN
+* **Creación de vendedor:**
+  Formulario para registrar un nuevo vendedor.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e8afa3b-3360-4373-9121-220fb9b0a77d" />
 
 ---
 
 # **Módulo de Planes de Venta**
 
-Permite definir y administrar los objetivos comerciales por vendedor, región o producto.
+Permite definir y administrar los objetivos comerciales por región.
 
 <br>
 
 * **Listado de planes de venta:**
-  Vista general de los planes activos, indicando metas trimestrales y responsables asignados.
-  IMAGEN
+  Vista general de los planes activos, indicando metas de ventas del período y zona.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/c7f1bec9-c085-4751-8f0f-896c486a868c" />
 
 <br>
 
-* **Creación/Edición de plan de ventas:**
-  Formulario para establecer metas de venta por producto, zona geográfica y periodo.
-  IMAGEN
+* **Creación de plan de ventas:**
+  Formulario para establecer metas de venta.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/bbe6254b-1ef6-4f0c-a91a-7314ddc448eb" />
 
 ---
 
