@@ -165,23 +165,25 @@ Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [
 
 ## 2. Evidencias de cierre sprint
 
-### Burndown chart
+### a) Burndown chart
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/7ace93a7-d110-47a4-9279-209b561fab83" />
 
-### Velocity chart
+### b) Velocity chart
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/de522baf-093c-43b4-ab36-f06bda496aba" />
 
-### Business value chart
+### c) Business value chart
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4425576-f93a-4794-a9c8-19e1bb4b39d8" />
 
-### Release burndown chart
+### d) Release burndown chart
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0fb86cc1-1ef7-4ce4-a332-14a749db62bd" />
 
-### Retrospectiva
+### e) Code coverage 
+
+### f) Retrospectiva
 Después de la retrospectiva realizada con el equipo, se evidenciaron las siguientes conclusiones:
 
 * Es necesario validar las dependencias entre HU previo a la asignación.
@@ -200,8 +202,8 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 
 * [Instructivo de usuario para el uso del producto ‐ Movil](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Movil)
 
-## Tablero del proyecto
+## 4. Tablero del proyecto
 https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
 
-## Video con evidencias
+## 5. Video con evidencias
 [Link del video en voicethread](https://voicethread.com/myvoice/thread/31863952/180375773)
