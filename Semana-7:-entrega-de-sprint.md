@@ -195,9 +195,9 @@ Después de la retrospectiva realizada con el equipo, se evidenciaron las siguie
 
 ## 3. Documentación del producto final
 
-### [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
+### a) [Documentación técnica](https://github.com/MISO-projects/medisupply-backend/wiki/Documentación-técnica)
 
-### Instructivo de usuario para el uso del producto
+### b) Instructivo de usuario para el uso del producto
 
 * [Instructivo Web](https://github.com/MISO-projects/medisupply-backend/wiki/Instructivo-de-usuario-para-el-uso-del-producto-%E2%80%90-Web)
 
