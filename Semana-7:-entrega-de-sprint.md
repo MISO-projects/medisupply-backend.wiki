@@ -35,7 +35,7 @@ El merge se bloquea si no pasan las pruebas unitarias.
 Cuando se completa un pull request, se mergea a la rama main donde se realiza el despliegue al cluster de GKE, 
 utilizando los archivos de configuración de Kubernetes en el repositorio. La siguiente imagen muestra el flujo de trabajo:
 
-<img width="50%" alt="thrunk" src="https://github.com/user-attachments/assets/6ae882ad-e91b-4a25-9a13-b6158c76c0e5" />
+<img width="60%" alt="thrunk" src="https://github.com/user-attachments/assets/6ae882ad-e91b-4a25-9a13-b6158c76c0e5" />
 
 En la siguiente sección se pueden observar las evidencias de la integración y despliegue continuo de las feature trabajadas en este sprint:
 
