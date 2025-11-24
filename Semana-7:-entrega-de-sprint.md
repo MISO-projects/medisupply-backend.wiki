@@ -214,4 +214,4 @@ https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1
 
 
 ## 5. Video con evidencias
-[Link del video en voicethread](https://voicethread.com/myvoice/thread/31863952/180375773)
+[Link del video en voicethread](https://voicethread.com/myvoice/thread/31952034)
