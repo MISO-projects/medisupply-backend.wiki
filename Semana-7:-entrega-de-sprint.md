@@ -170,7 +170,7 @@ Las pruebas de accesibilidad realizadas con Axe se detallan en el documento de [
 
 ### d) Release burndown chart
 
-<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0fb86cc1-1ef7-4ce4-a332-14a749db62bd" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/ed103166-7501-4131-ab95-8a5c93126ad4" />
 
 ### e) Code coverage 
 
