@@ -1,4 +1,4 @@
-## ✅ Lo que salió bien
+## Lo que salió bien
 
 * **Buen diseño inicial de las aplicaciones:** Una arquitectura bien planteada y mockups adecuados hechos en el Proyecto 1 permitió implementar funcionalidades rápidamente.
 * **Preparación anticipada de la infraestructura:** Reservar tiempo para configurar la infraestructura (incluso antes de iniciar Proyecto 2) permitió avanzar con tranquilidad en el desarrollo desde el Sprint 1.
@@ -14,7 +14,7 @@
 
 ---
 
-## ⚠️ Lo que pudo mejorar
+## Lo que pudo mejorar
 
 * **Revisión de dependencias entre tareas:** Hubo casos donde las HU no estaban considerando relaciones clave con otras, generando bloqueos evitables o incluso ajustes durante el sprint.
 * **Preparación de las sustentaciones:** Es importante preparar la presentación con anticipación y contar con apoyo visual que facilite al tutor seguir el flujo de la demo.
