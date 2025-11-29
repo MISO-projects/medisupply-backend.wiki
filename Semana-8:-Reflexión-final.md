@@ -1,3 +1,10 @@
+
+# Cierre del tablero del proyecto
+- [Historias completadas](https://medisupply-miso.atlassian.net/issues/?jql=type%20%3D%20Story%20AND%20project%20%3D%20MEDSUP%20AND%20status%20%3D%20Finalizado%20AND%20statuscategory%20%3D%20Complete%0AORDER%20BY%20updated%20DESC%2C%20%22cf%5B10020%5D%22%20ASC)
+
+# Video con evidencias del proceso y el producto final desarrollado
+- https://youtu.be/NufW2HTL-Wk
+
 ## Lo que salió bien
 
 * **Buen diseño inicial de las aplicaciones:** Una arquitectura bien planteada y mockups adecuados hechos en el Proyecto 1 permitió implementar funcionalidades rápidamente.
